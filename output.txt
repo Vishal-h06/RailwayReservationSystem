@@ -1,0 +1,280 @@
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 3
+
+--- CONFIRMED PASSENGERS ---
+No confirmed passengers.
+
+--- VACANT SEATS ---
+1 2 3 4 5 6 7 8 9 10 
+Total vacant seats: 10
+
+--- WAITING LIST (FIFO) ---
+Waiting list is empty.
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 101
+Enter passenger name: Aarav Sharma
+Enter journey details: Bengaluru to Mysuru
+Booking confirmed! Booking ID: 1001
+Allocated seat number: 1
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 102
+Enter passenger name: Diya Nair
+Enter journey details: Bengaluru to Chennai
+Booking confirmed! Booking ID: 1002
+Allocated seat number: 2
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 103
+Enter passenger name: Rohan Verma
+Enter journey details: Bengaluru to Hyderabad
+Booking confirmed! Booking ID: 1003
+Allocated seat number: 3
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 104
+Enter passenger name: Sneha Iyer
+Enter journey details: Bengaluru to Kochi
+Booking confirmed! Booking ID: 1004
+Allocated seat number: 4
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 105
+Enter passenger name: Karthik Rao
+Enter journey details: Bengaluru to Hubballi
+Booking confirmed! Booking ID: 1005
+Allocated seat number: 5
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 106
+Enter passenger name: Meera Patel
+Enter journey details: Bengaluru to Mumbai
+Booking confirmed! Booking ID: 1006
+Allocated seat number: 6
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 107
+Enter passenger name: Vikram Reddy
+Enter journey details: Bengaluru to Visakhapatnam
+Booking confirmed! Booking ID: 1007
+Allocated seat number: 7
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 108
+Enter passenger name: Ananya Das
+Enter journey details: Bengaluru to Kolkata
+Booking confirmed! Booking ID: 1008
+Allocated seat number: 8
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 109
+Enter passenger name: Siddharth Menon
+Enter journey details: Bengaluru to Coimbatore
+Booking confirmed! Booking ID: 1009
+Allocated seat number: 9
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 110
+Enter passenger name: Priya Kulkarni
+Enter journey details: Bengaluru to Pune
+Booking confirmed! Booking ID: 1010
+Allocated seat number: 10
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 101
+Passenger ID already exists.
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 111
+Enter passenger name: Rahul Gowda
+Enter journey details: Bengaluru to Mangaluru
+No seat available. Added to waiting list.
+Waiting-list position: 1
+Booking reference: 1011
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 1
+Enter Passenger ID: 112
+Enter passenger name: Kavya Shetty
+Enter journey details: Bengaluru to Goa
+No seat available. Added to waiting list.
+Waiting-list position: 2
+Booking reference: 1012
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 3
+
+--- CONFIRMED PASSENGERS ---
+Seat: 1 | Passenger ID: 101 | Booking ID: 1001 | Name: Aarav Sharma | Journey: Bengaluru to Mysuru
+Seat: 2 | Passenger ID: 102 | Booking ID: 1002 | Name: Diya Nair | Journey: Bengaluru to Chennai
+Seat: 3 | Passenger ID: 103 | Booking ID: 1003 | Name: Rohan Verma | Journey: Bengaluru to Hyderabad
+Seat: 4 | Passenger ID: 104 | Booking ID: 1004 | Name: Sneha Iyer | Journey: Bengaluru to Kochi
+Seat: 5 | Passenger ID: 105 | Booking ID: 1005 | Name: Karthik Rao | Journey: Bengaluru to Hubballi
+Seat: 6 | Passenger ID: 106 | Booking ID: 1006 | Name: Meera Patel | Journey: Bengaluru to Mumbai
+Seat: 7 | Passenger ID: 107 | Booking ID: 1007 | Name: Vikram Reddy | Journey: Bengaluru to Visakhapatnam
+Seat: 8 | Passenger ID: 108 | Booking ID: 1008 | Name: Ananya Das | Journey: Bengaluru to Kolkata
+Seat: 9 | Passenger ID: 109 | Booking ID: 1009 | Name: Siddharth Menon | Journey: Bengaluru to Coimbatore
+Seat: 10 | Passenger ID: 110 | Booking ID: 1010 | Name: Priya Kulkarni | Journey: Bengaluru to Pune
+
+--- VACANT SEATS ---
+No vacant seats
+Total vacant seats: 0
+
+--- WAITING LIST (FIFO) ---
+1. Passenger ID: 111 | Booking ID: 1011 | Name: Rahul Gowda | Journey: Bengaluru to Mangaluru
+2. Passenger ID: 112 | Booking ID: 1012 | Name: Kavya Shetty | Journey: Bengaluru to Goa
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 2
+Enter Passenger ID to cancel: 103
+Booking 1003 cancelled.
+Waiting passenger Rahul Gowda (ID 111) has been confirmed.
+Allocated seat number: 3
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 2
+Enter Passenger ID to cancel: 107
+Booking 1007 cancelled.
+Waiting passenger Kavya Shetty (ID 112) has been confirmed.
+Allocated seat number: 7
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 2
+Enter Passenger ID to cancel: 110
+Booking 1010 cancelled.
+Seat number 10 is now vacant.
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 2
+Enter Passenger ID to cancel: 999
+Invalid ID: no confirmed booking found.
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 3
+
+--- CONFIRMED PASSENGERS ---
+Seat: 1 | Passenger ID: 101 | Booking ID: 1001 | Name: Aarav Sharma | Journey: Bengaluru to Mysuru
+Seat: 2 | Passenger ID: 102 | Booking ID: 1002 | Name: Diya Nair | Journey: Bengaluru to Chennai
+Seat: 3 | Passenger ID: 111 | Booking ID: 1011 | Name: Rahul Gowda | Journey: Bengaluru to Mangaluru
+Seat: 4 | Passenger ID: 104 | Booking ID: 1004 | Name: Sneha Iyer | Journey: Bengaluru to Kochi
+Seat: 5 | Passenger ID: 105 | Booking ID: 1005 | Name: Karthik Rao | Journey: Bengaluru to Hubballi
+Seat: 6 | Passenger ID: 106 | Booking ID: 1006 | Name: Meera Patel | Journey: Bengaluru to Mumbai
+Seat: 7 | Passenger ID: 112 | Booking ID: 1012 | Name: Kavya Shetty | Journey: Bengaluru to Goa
+Seat: 8 | Passenger ID: 108 | Booking ID: 1008 | Name: Ananya Das | Journey: Bengaluru to Kolkata
+Seat: 9 | Passenger ID: 109 | Booking ID: 1009 | Name: Siddharth Menon | Journey: Bengaluru to Coimbatore
+
+--- VACANT SEATS ---
+10 
+Total vacant seats: 1
+
+--- WAITING LIST (FIFO) ---
+Waiting list is empty.
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 5
+Invalid choice. Try again.
+
+===== RAILWAY RESERVATION SYSTEM =====
+1. Book ticket
+2. Cancel ticket
+3. Display all details
+4. Exit
+Enter your choice: 4
+Thank you. Program terminated.
