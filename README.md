@@ -1,4 +1,9 @@
-# Railway Reservation and Waiting List System (25BCSL307A)
+<div align="center">
+  <img src="docs/banner.svg" alt="Railway Reservation System" width="100%" />
+  <br/><br/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-34D399?style=flat-square&labelColor=0F172A" alt="MIT License"/></a> <img src="https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white&labelColor=0F172A" alt="C"/>
+</div>
+
 
 A menu-driven **C** program demonstrating train seat reservation and FIFO waiting-list management using an array of structures and a singly linked-list queue.
 
