@@ -1,0 +1,20 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+a.out
+railway_reservation
+
+# Object files & debug symbols
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.pdb
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
